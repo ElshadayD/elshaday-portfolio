@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elshaday Desalegn Asfaw | AI Researcher</title>
+<meta name="description" content="AI researcher building speech and language technology for low-resource Ethiopian languages: NLP, ASR, deep learning and computer vision.">
+<meta name="theme-color" content="#070b0a">
+<meta property="og:title" content="Elshaday Desalegn Asfaw | AI Researcher">
+<meta property="og:description" content="Speech and language AI for low-resource Ethiopian languages.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>አ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="glow" id="glow"></div>
+
+<header class="site-header">
+  <nav class="nav container" aria-label="Main">
+    <a class="brand" href="#home">Elshaday<span>.</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Research</a><a href="#contact">Contact</a>
+    </div>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+    <button class="icon-btn menu-toggle" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="container hero-inner">
+    <p class="eyebrow"><span class="dot"></span>OPEN TO REMOTE RESEARCH ROLES</p>
+    <h1>Teaching machines<br>to hear <em id="rot">Tigrinya</em><span class="caret">|</span></h1>
+    <p class="lead">I'm <b>Elshaday Desalegn Asfaw</b>, an AI researcher (MSc, Information &amp; Data Science) building speech and language technology for low-resource Ethiopian languages.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#projects">Explore my work ↗</a>
+      <a class="btn" href="assets/Elshaday_Desalegn_CV.pdf" target="_blank" rel="noopener">View CV ↓</a>
+    </div>
+    <div class="geez" aria-hidden="true"><span>አማርኛ</span><span>ትግርኛ</span><span>Afaraf</span><span>Soomaali</span><span>ወላይታ</span></div>
+  </div>
+</section>
+
+<section class="ticker" aria-hidden="true"><div class="track" id="track"></div></section>
+
+<section class="section container" id="about">
+  <p class="eyebrow rv">01 / ABOUT</p>
+  <div class="about-grid">
+    <div class="rv">
+      <h2>Why models fail is more interesting than why they work.</h2>
+      <p>My research sits across machine learning and NLP: transformers, transfer learning and rigorous evaluation, with a focus on performance when data and compute are scarce. Today I fine-tune multilingual speech models for Tigrinya, Somali, Wolaytta and Afar, comparing approaches with WER and CER.</p>
+      <p>Previously I built a risk-management ML system and an Amharic NLP toolkit at INSA, and evaluated Amharic LLM outputs for Cohere.</p>
+    </div>
+    <div class="stats rv">
+      <div><b data-n="4">0</b><span>years in ML</span></div>
+      <div><b data-n="8">0</b><span>public projects</span></div>
+      <div><b data-n="5">0</b><span>languages studied</span></div>
+      <div><b data-n="1">0</b><span>journal paper</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section container" id="experience">
+  <p class="eyebrow rv">02 / EXPERIENCE</p>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<section class="section container" id="projects">
+  <p class="eyebrow rv">03 / SELECTED PROJECTS</p>
+  <div class="filters" id="filters" role="tablist"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="section dark" id="publications">
+  <div class="container">
+    <p class="eyebrow rv">04 / PUBLICATION</p>
+    <article class="pub rv">
+      <span class="year">2026</span>
+      <div>
+        <p class="kicker">KNOWLEDGE-BASED SYSTEMS · AMHARIC NLP</p>
+        <h3>Improving Amharic legal question answering with Retrieval-Augmented Generation and locally-sourced data</h3>
+        <p>Elshaday Desalegn, Natanim Berhanu, Seble Hailu, Terefe Feyisa, Tewodros Legesse, Yonas Bekele, Yohannes Adigeh, Zinawork Assefa. Vol. 346, 116194.</p>
+        <a class="btn" href="https://www.sciencedirect.com/science/article/abs/pii/S0950705126009202" target="_blank" rel="noopener">Read on ScienceDirect ↗</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section container" id="skills">
+  <p class="eyebrow rv">05 / TOOLKIT</p>
+  <div class="chips rv" id="chips"></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container rv">
+    <p class="eyebrow">06 / GET IN TOUCH</p>
+    <h2>Let's build AI that speaks everyone's language.</h2>
+    <a class="mail" href="mailto:elshadaydesalegn14@gmail.com">elshadaydesalegn14@gmail.com ↗</a>
+    <div class="actions">
+      <a class="btn" href="https://github.com/ElshadayD" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://www.linkedin.com/in/elsha-day/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer container">
+  <span>© <span id="year"></span> Elshaday Desalegn Asfaw</span>
+  <a href="#home">Back to top ↑</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

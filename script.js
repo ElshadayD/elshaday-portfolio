@@ -3,9 +3,9 @@
    Leave a link as "" and its button shows "Demo coming soon".
 ------------------------------------------------------------------- */
 const DEMO_LINKS = {
-  simclr:    "", // SimCLR chest X-ray demo: paste the URL once the demo is hosted
+  simclr:    "https://huggingface.co/spaces/Elshaday/Lumen_xray",
   sentiment: "",
-  ner:       "",
+  ner:       "https://huggingface.co/spaces/Elshaday/AmharicNER",
   rag:       "",
   news:      "",
   youtube:   "",

@@ -6,7 +6,7 @@ const DEMO_LINKS = {
   simclr:    "https://huggingface.co/spaces/Elshaday/Lumen_xray",
   sentiment: "",
   ner:       "https://huggingface.co/spaces/Elshaday/AmharicNER",
-  rag:       "https://rag-demogit-ybxqge27jbiccu4efvgtcn.streamlit.app/",
+  rag:       "https://legal-rag-amharic.streamlit.app/",
   news:      "",
   youtube:   "",
   asr:       "",
